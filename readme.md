@@ -1,7 +1,29 @@
-# Meu Projeto
+# Projeto Git - Atividade
 
-Projeto simples para atividade 1 da materia devops de Git.
+## 📌 Descrição
+Projeto simples utilizando Git e GitHub para versionamento.
 
-## Aprendizados
+---
 
--aprendi muito git
+## 📸 Evidências
+
+### 1. Git status antes do commit
+![status antes](git%20commit.png)
+
+### 2. Git status depois do commit
+![status depois](git%20commit%20status.png)
+
+### 3. Histórico de commits
+![log](historico%20de%20commits.png)
+
+### 4. Criação de branch
+![branch](git%20branch.png)
+
+### 5. Pull Request
+![pr](pull%20request.png)
+
+### 6. Conflito
+![conflito](conflict.png)
+
+### 7. Conflito resolvido
+![resolvido](conflito%20resolvido.png)
