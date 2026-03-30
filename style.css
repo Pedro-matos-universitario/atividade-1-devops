@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  margin: 0;
+  height: 100vh;
+
+  /* Fundo tipo estrada */
+  background: linear-gradient(
+    to bottom,
+    #001f3f 0%,     /* céu */
+    #003366 40%,
+    #222 40%,       /* estrada começa */
+    #111 100%
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Press Start 2P', cursive;
+  color: #fff;
+  text-align: center;
+}
+
+/* Container estilo HUD de corrida */
+.container {
+  padding: 40px;
+  background: #000;
+  border: 5px solid #00ffff;
+
+  /* neon glow */
+  box-shadow: 
+    0 0 10px #00ffff,
+    0 0 20px #00ffff,
+    5px 5px 0px #000;
+
+  max-width: 420px;
+}
+
+/* Título grande estilo arcade */
+h1 {
+  font-size: 22px;
+  color: #00ffff;
+
+  text-shadow: 
+    2px 2px 0px #000,
+    0 0 10px #00ffff;
+
+  margin-bottom: 30px;
+}
+
+/* Texto */
+p {
+  font-size: 12px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+/* Botão estilo game */
+button {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 10px;
+
+  background: #ff0033;
+  color: white;
+
+  border: 4px solid #fff;
+  padding: 12px 20px;
+
+  cursor: pointer;
+
+  box-shadow: 4px 4px 0px #000;
+  transition: 0.1s;
+}
+
+button:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
+
+/* Linhas da estrada (efeito movimento) */
+body::after {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 20px,
+    rgba(255,255,255,0.2) 20px,
+    rgba(255,255,255,0.2) 30px
+  );
+
+  opacity: 0.2;
+  pointer-events: none;
+}
